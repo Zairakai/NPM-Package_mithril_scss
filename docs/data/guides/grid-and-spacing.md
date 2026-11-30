@@ -1,4 +1,9 @@
-# Grid and spacing
+---
+title: Grid and spacing
+description: The grid and the spacing scale.
+sidebar:
+  order: 4
+---
 
 The grid and the spacing scale are `%placeholders` generated from the `$grids` and `$spacings` maps. Extend the one you need:
 
@@ -28,7 +33,7 @@ The mixins give the same without `@extend`:
 }
 ```
 
-See the [mixins](/reference/mixins) and [placeholders](/reference/placeholders) references.
+See the [mixins](../../reference/mixins/) and [placeholders](../../reference/placeholders/) references.
 
 ## Breakpoints, mobile first
 

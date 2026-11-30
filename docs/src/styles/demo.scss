@@ -1,0 +1,27 @@
+// The gallery shows the component styles of this very package, limited to .zk-demo so they do not
+// touch the classes of the site. They come from the source tree of the version being built.
+@use "../../../src/components" with (
+  $scope: ".zk-demo"
+);
+
+// The colors of the site are the blue-grey of the theme tokens of the framework.
+:root {
+  --sl-color-accent-low: #cfd8dc;
+  --sl-color-accent: #546e7a;
+  --sl-color-accent-high: #263238;
+}
+
+:root[data-theme="dark"] {
+  --sl-color-accent-low: #263238;
+  --sl-color-accent: #78909c;
+  --sl-color-accent-high: #cfd8dc;
+}
+
+.zk-demo {
+  padding: 1rem;
+  margin: 1rem 0;
+  color: var(--on-surface);
+  background: var(--surface);
+  border: 1px solid var(--zk-border);
+  border-radius: var(--zk-radius-lg);
+}

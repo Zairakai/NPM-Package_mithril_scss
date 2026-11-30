@@ -1,12 +1,19 @@
+---
+title: Gallery
+description: The component styles applied to the markup of @zairakai/vue-components.
+sidebar:
+  order: 7
+---
+
 <!-- markdownlint-disable MD033 -->
 
 # Gallery
 
-The [component styles](/guide/components) applied to the markup of `@zairakai/vue-components`. Switch the theme of the site (the moon at the top right) to see the dark mode: the styles follow `data-theme`.
+The [component styles](../components/) applied to the markup of `@zairakai/vue-components`. Switch the theme of the site (the moon at the top right) to see the dark mode: the styles follow `data-theme`.
 
 ## Display
 
-<div class="zk-demo vp-raw">
+<div class="zk-demo not-content">
   <div class="card" style="max-inline-size: 22rem">
     <div class="card-header">Card title</div>
     <div class="card-body">The body of the card, on the surface color.</div>
@@ -37,7 +44,7 @@ The [component styles](/guide/components) applied to the markup of `@zairakai/vu
 
 ## Feedback
 
-<div class="zk-demo vp-raw">
+<div class="zk-demo not-content">
   <div class="alert" data-variant="success" role="status">
     <div class="alert-body"><p class="alert-title">Saved</p>Your changes were saved.</div>
   </div>
@@ -50,7 +57,7 @@ The [component styles](/guide/components) applied to the markup of `@zairakai/vu
 
 ## Navigation
 
-<div class="zk-demo vp-raw">
+<div class="zk-demo not-content">
   <div class="tabs">
     <div class="tab-list" role="tablist">
       <button type="button" class="tab" role="tab" aria-selected="true">Overview</button>
@@ -76,7 +83,7 @@ The [component styles](/guide/components) applied to the markup of `@zairakai/vu
 
 ## Data and content
 
-<div class="zk-demo vp-raw">
+<div class="zk-demo not-content">
   <table class="data-table">
     <caption>People</caption>
     <thead>
@@ -97,7 +104,7 @@ The [component styles](/guide/components) applied to the markup of `@zairakai/vu
 
 ## Form
 
-<div class="zk-demo vp-raw">
+<div class="zk-demo not-content">
   <div class="combobox">
     <label class="combobox-label" for="gallery-fruit">Fruit</label>
     <div class="combobox-control">

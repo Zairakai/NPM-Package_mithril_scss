@@ -1,8 +1,13 @@
-# Tokens and theming
+---
+title: Tokens and theming
+description: The design tokens, the light and dark themes, and how to change them.
+sidebar:
+  order: 2
+---
 
 ## Sass tokens
 
-The tokens are Sass maps in `src/variables.scss`: `$colors` (the Material palette), `$theme` (the semantic tokens), `$spacings`, `$shape-radius`, `$elevations`, `$font-size`, `$breakpoints`, `$grids` and more. See the [variables reference](/reference/variables).
+The tokens are Sass maps in `src/variables.scss`: `$colors` (the Material palette), `$theme` (the semantic tokens), `$spacings`, `$shape-radius`, `$elevations`, `$font-size`, `$breakpoints`, `$grids` and more. See the [variables reference](../../reference/variables/).
 
 ## CSS custom properties
 
@@ -22,13 +27,13 @@ It writes `--primary`, `--on-primary`, `--surface`, `--on-surface`, `--backgroun
 
 ## Light and dark
 
-The [component styles](/guide/components) write the tokens for light, and for dark under `:root[data-theme="dark"]` and, when `data-theme` is not `light`, under `prefers-color-scheme: dark`. The theme switcher of `@zairakai/vue-components` writes `data-theme` on the page.
+The [component styles](../components/) write the tokens for light, and for dark under `:root[data-theme="dark"]` and, when `data-theme` is not `light`, under `prefers-color-scheme: dark`. The theme switcher of `@zairakai/vue-components` writes `data-theme` on the page.
 
 `color-scheme` is set for you, so the form controls and the scroll bars follow.
 
 ## Material 3 as the base
 
-The maps follow Material 3, and Material 2 where Material 3 says nothing. They are values to change: see `$overrides` in [getting started](/guide/getting-started).
+The maps follow Material 3, and Material 2 where Material 3 says nothing. They are values to change: see `$overrides` in [getting started](../getting-started/).
 
 | Map | Material 3 |
 | --- | --- |

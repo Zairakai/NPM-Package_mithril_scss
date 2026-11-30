@@ -1,4 +1,9 @@
-# Motion and animations
+---
+title: Motion and animations
+description: The animations and how the component styles use them.
+sidebar:
+  order: 6
+---
 
 Everything moves with CSS only. The durations and easings are the ones of Material 3, in `$durations` and `$easings`, and nothing moves for the readers who set `prefers-reduced-motion`.
 
@@ -23,7 +28,7 @@ What enters the screen is slower and decelerates, what leaves is faster and acce
 | Enter | 400ms, emphasized decelerate | 250ms, standard decelerate |
 | Exit | 200ms, emphasized accelerate | 200ms, standard accelerate |
 
-The [component styles](/guide/components) follow it: a `<dialog class="modal">` or `drawer` fades and grows in and the other way out, with its scrim, and a `popover` or a toast comes in the same way. It is `@starting-style` and `allow-discrete` transitions, so a browser that does not know them just shows and hides the element. The tokens are `--zk-duration-enter`, `--zk-easing-enter`, `--zk-duration-exit` and `--zk-easing-exit`, and their `-small` versions.
+The [component styles](../components/) follow it: a `<dialog class="modal">` or `drawer` fades and grows in and the other way out, with its scrim, and a `popover` or a toast comes in the same way. It is `@starting-style` and `allow-discrete` transitions, so a browser that does not know them just shows and hides the element. The tokens are `--zk-duration-enter`, `--zk-easing-enter`, `--zk-duration-exit` and `--zk-easing-exit`, and their `-small` versions.
 
 ## The keyframes
 
