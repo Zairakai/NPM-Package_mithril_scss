@@ -1,4 +1,9 @@
-# Component styles
+---
+title: Component styles
+description: The opt-in styles for the class hooks and state attributes of @zairakai/vue-components.
+sidebar:
+  order: 3
+---
 
 `@zairakai/vue-components` ships no style: its components give the markup, the accessibility and the behaviour, with a stable class on every part and `data-*` / ARIA attributes for the state. This stylesheet is a ready-made look for them, built on the tokens of the framework.
 
