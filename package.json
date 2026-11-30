@@ -95,13 +95,13 @@
     "smol-toml": "1.9.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "@vitest/coverage-v8": "^5.1.0",
-    "@zairakai/js-dev-tools": "^4.2.0",
-    "knip": "^6.45.1",
+    "@types/node": "^26.6.11",
+    "@vitest/coverage-v8": "^5.1.2",
+    "@zairakai/js-dev-tools": "^4.8.0",
+    "knip": "^6.49.0",
     "sass": "^1.108.2",
     "sort-package-json": "^4.1.0",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   },
   "engines": {
     "node": ">=24.0.0"

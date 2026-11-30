@@ -1,4 +1,9 @@
-# Getting started
+---
+title: Getting started
+description: Install the framework, import it and set it up.
+sidebar:
+  order: 1
+---
 
 ## Install
 
@@ -22,7 +27,7 @@ Or take only what you need:
 @use "@zairakai/mithril-scss/src/variables" as vars;
 ```
 
-The [component styles](/guide/components) output CSS, and start with the base reset. Turn it off with `$reset: false` if you load your own or already `@use` the reset (the CSS would be written twice):
+The [component styles](../components/) output CSS, and start with the base reset. Turn it off with `$reset: false` if you load your own or already `@use` the reset (the CSS would be written twice):
 
 ```scss
 @use "@zairakai/mithril-scss/components";
@@ -43,7 +48,7 @@ Every design token is `!default`: give your value in the `@use` that loads the f
 );
 ```
 
-The settings (`$default-font-size`, `$default-line-height`, `$default-grid-columns`, `$element-separator`, `$overrides`) are in `src/config.scss`, see the [configuration reference](/reference/config). The component styles take them in their own `with (...)`.
+The settings (`$default-font-size`, `$default-line-height`, `$default-grid-columns`, `$element-separator`, `$overrides`) are in `src/config.scss`, see the [configuration reference](../../reference/config/). The component styles take them in their own `with (...)`.
 
 ### Change a few keys of a map
 

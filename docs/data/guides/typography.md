@@ -1,4 +1,9 @@
-# Typography
+---
+title: Typography
+description: The typography tokens and the styles of the text.
+sidebar:
+  order: 5
+---
 
 The type scale is the one of Material 3: 15 styles, `display`, `headline`, `title`, `body` and `label`, each in `large`, `medium` and `small`. The sizes, line heights and tracking are in px in `$type-scale`, and written in rem where they are used, so they follow the base font size (`$default-font-size`).
 

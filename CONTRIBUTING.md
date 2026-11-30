@@ -54,5 +54,23 @@
 
 ---
 
+## Documentation site
+
+The site has the guides, a gallery of the component styles and the reference of the Sass API. The reference is **generated** from the SassDoc comments (`///`) of `src/`, so it cannot drift from the code: write the documentation where the function, the mixin or the variable is written.
+
+| Where | What |
+| :--- | :--- |
+| `docs/data/guides/*.md` | The guides, written by hand, with their own front matter. |
+| `docs/data/index.md` | The home page. |
+| `docs/scripts/pages.mjs` | Reads the SassDoc comments and writes the pages of the reference. Not published by the setup. |
+| `docs/astro.extend.mjs`, `docs/src/styles/demo.scss` | The styles of the gallery, which are the component styles of this package, limited to `.zk-demo`. Not published by the setup. |
+| The rest of `docs/` | The generic part of the site, published by `@zairakai/js-dev-tools` (`setup-project.sh --publish=docs`): do not edit it here. |
+
+- Try the site: in the Node image, `cd docs && npm ci && npm run build`, then serve `docs/dist`.
+- The job `pages` of the pipeline builds the site of every released version from its own tag, and of `main` as `next`. Only the latest version is indexed.
+- The pages, the assets and `docs/node_modules` are not committed.
+
+---
+
 [handbook-contributing]: https://gitlab.com/zairakai/handbook/-/blob/main/CONTRIBUTING.md
 [git-rules]: https://gitlab.com/zairakai/handbook/-/blob/main/policies/git-rules.md
