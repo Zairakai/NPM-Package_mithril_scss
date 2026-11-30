@@ -94,7 +94,7 @@ The look is made of CSS custom properties (`--primary`, `--surface`, `--zk-borde
 
 ## Documentation
 
-The [documentation site][docs] has the guides and the reference of the functions, mixins, variables and placeholders (parameters, return values, examples), generated from the SassDoc comments of the source: the README does not repeat it. Build it with `cd docs && npm ci && npm run dev`. It is published with GitLab Pages from `main`, with the documentation of every released version (selector at the top right, `next` is `main`) and a gallery of the component styles.
+The [documentation site][docs] has the guides and the reference of the functions, mixins, variables and placeholders (parameters, return values, examples), generated from the SassDoc comments of the source: the README does not repeat it. It is published with GitLab Pages, with the documentation of every released version (selector at the top right, `next` is `main`) and a gallery of the component styles.
 
 ---
 
