@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://gitlab.com/zairakai/npm-packages/mithril-scss/-/raw/main/assets/icon.png" alt="Mithril SCSS" width="160">
+  <img src="https://gitlab.com/zairakai/npm-packages/mithril-scss/-/raw/main/assets/banner.png" alt="Mithril SCSS: a lightweight modular SCSS framework" width="720">
 </p>
 
 # Mithril SCSS
