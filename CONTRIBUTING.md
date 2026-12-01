@@ -23,12 +23,12 @@
 
 | Type | Guidelines |
 | :--- | :--- |
-| **🐛 Bug Reports** | Use the issue template. Include minimal reproduction steps, browser/Node.js version, and SCSS compiler version. |
-| **✨ Feature Requests** | Describe the use case. Must fit the scope (grid, spacing, typography, responsive utilities). |
-| **📐 Grid System** | In `src/grid.scss`. Follow mobile-first BEM approach. Keep breakpoints consistent with `src/variables.scss`. |
-| **📏 Spacing / Variables** | In `src/spacing.scss` and `src/variables.scss`. Keep naming stable - breaking changes require major bump. |
-| **🎨 Mixins / Functions** | In `src/mixins.scss` and `src/functions.scss`. Document input/output. Export from `src/index.scss`. |
-| **🧩 New Modules** | Follow BEM naming convention. Add to `src/index.scss`. Include compile test in `tests/unit/`. |
+| **Bug Reports** | Use the issue template. Include minimal reproduction steps, browser/Node.js version, and SCSS compiler version. |
+| **Feature Requests** | Describe the use case. Must fit the scope (grid, spacing, typography, responsive utilities). |
+| **Grid System** | In `src/grid.scss`. Follow mobile-first BEM approach. Keep breakpoints consistent with `src/variables.scss`. |
+| **Spacing / Variables** | In `src/spacing.scss` and `src/variables.scss`. Keep naming stable - breaking changes require major bump. |
+| **Mixins / Functions** | In `src/mixins.scss` and `src/functions.scss`. Document input/output. Export from `src/index.scss`. |
+| **New Modules** | Follow BEM naming convention. Add to `src/index.scss`. Include compile test in `tests/unit/`. |
 
 ---
 
