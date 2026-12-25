@@ -169,6 +169,24 @@ describe('exports of the package', () => {
     })
   })
 
+  describe('drawer', () => {
+    const css = sass.compile(entry, { style: 'expanded' }).css
+
+    it.each([
+      ['left', 'translateX(-100%)'],
+      ['top', 'translateY(-100%)'],
+      ['bottom', 'translateY(100%)'],
+    ])('slides from the %s edge of data-placement', (placement, from) => {
+      expect(css).toContain(
+        `.drawer[data-placement=${placement}] {\n  --zk-drawer-from: ${from};`,
+      )
+    })
+
+    it('slides from the right edge without data-placement', () => {
+      expect(css).toContain('var(--zk-drawer-from, translateX(100%))')
+    })
+  })
+
   describe('focus ring', () => {
     it('is the one of $focus-ring, in rem, and can be changed with $overrides', () => {
       const css = sass.compile(entry, { style: 'expanded' }).css

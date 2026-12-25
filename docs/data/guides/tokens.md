@@ -67,3 +67,9 @@ A role is a tone of a color: a container is tone 90 of its color in the light mo
 The component styles ask for more contrast when the reader does (`prefers-contrast: more`: stronger borders and muted text), use the system colors in forced colors (`forced-colors: active`), and stop the ripple, the transitions and the animations for `prefers-reduced-motion`.
 
 The ripple of a press is the `.ripple` class, or `@include mx.ripple` from Sass. It is CSS only: centered by default, and it starts where the press happened if you set `--ripple-x` and `--ripple-y`.
+
+## Examples
+
+- [Color roles](../../examples/color-roles/)
+- [Shapes and elevation](../../examples/shapes-elevation/)
+- [Accessibility](../../examples/accessibility/)

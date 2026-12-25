@@ -99,3 +99,7 @@ One rule everywhere: **the variables are the defaults, and a call can override t
 3. **The element**, for what is written in CSS, overrides with a custom property (`--animate-duration`, `--zk-focus`...), which can be set per selector.
 
 Values are in px in the variables and written in rem, so they follow the base font size at each level.
+
+## Examples
+
+- [Settings](../../examples/settings/)
