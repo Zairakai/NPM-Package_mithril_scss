@@ -56,3 +56,7 @@ The styles are written for the smallest screen first (a phone of 320px), and a m
 ```
 
 `respond-to($key, $range)` takes `min` (default, from the class up), `max` (up to the class) or `both`. For the wide but short screens (a phone in landscape), `media-queries-height(medium)` writes a `min-height` query. The grid goes from 4 columns on a phone to 8 on a tablet and 12 from `expanded`, like Material. Change the classes with `$overrides: (breakpoints: (medium: 640px))`.
+
+## Examples
+
+- [Breakpoints and grid](../../examples/breakpoints-grid/)
