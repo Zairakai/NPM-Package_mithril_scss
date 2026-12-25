@@ -76,3 +76,16 @@ A property of one animation wins over the general one: `--animate-fade-in-durati
 ```
 
 `animate($name, $duration, $easing, $iteration, $delay)` is for one selector: the timing is written in the rule. The durations (`short1` to `extra-long4`) and easings are keys of `$durations` and `$easings`. The keyframes have to be loaded: `@use "@zairakai/mithril-scss/animations"`.
+
+## Examples
+
+- [Motion](../../examples/motion/)
+- [State layers and ripple](../../examples/states-ripple/)
+
+## Checked in browsers
+
+Checked on Linux with Playwright, on Chromium 161, Firefox 162 and its WebKit build. Edge uses the Chromium engine. No check was made on Safari itself.
+
+- All three know `@starting-style`, `allow-discrete`, `@property` and `popover`. The ripple shows on a press, the two timing properties stay independent, and the animations stop with reduced motion.
+- Dialogs, drawers, popovers and toasts fade in on Chromium and Firefox. On the WebKit build, a dialog and a popover also do on a bare page, but its readings on the pages of this site are not reliable.
+- A base font size of 20px in the browser gives 20px at the root with the base reset, in Chromium and Firefox.

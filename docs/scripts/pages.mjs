@@ -3,6 +3,7 @@
 // and an overview.
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
+import examplePages from './examples.mjs'
 
 const files = {
   config: ['config.scss', 'Configuration', 'The settings: base font size, default grid, element separator. Set them with `@use ... with (...)`.'],
@@ -119,7 +120,7 @@ const cell = (text) =>
 const prose = (text) => text.replace(/</g, '&lt;').replace(/\{/g, '&#123;').replace(/\}/g, '&#125;')
 
 
-export default async ({ root, banner }) => {
+export default async ({ root, dataDir, banner }) => {
   const src = join(root, 'src')
   const pages = new Map()
   const overview = []
@@ -200,5 +201,10 @@ export default async ({ root, banner }) => {
     ].join('\n')
   )
 
-  return { pages, note: `${total} items` }
+  const examples = examplePages({ root, dataDir, banner })
+
+  examples.forEach((text, name) => pages.set(name, text))
+
+  // The menu of the examples is written in docs/astro.extend.mjs, to come after the guides.
+  return { pages, note: `${total} items, ${examples.size} example pages`, skipMenu: ['examples'] }
 }

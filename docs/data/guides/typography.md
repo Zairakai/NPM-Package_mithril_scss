@@ -45,3 +45,7 @@ Each style has an emphasized version, for the selected, the active and the impor
   )
 );
 ```
+
+## Examples
+
+- [Type scale](../../examples/type-scale/)
