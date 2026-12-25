@@ -163,7 +163,8 @@
   $hidden: scale(0.9);
 
   @if 'inline-end' == $from {
-    $hidden: translateX(100%);
+    // Its edge: `data-placement` changes it, the right one without it.
+    $hidden: var(--zk-drawer-from, translateX(100%));
   }
 
   opacity: 0;

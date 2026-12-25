@@ -73,6 +73,19 @@
   &:is(dialog) {
     @include shared.overlay-motion(inline-end);
   }
+
+  // It slides from the edge that `data-placement` names, as `Drawer` of vue-components writes it.
+  &[data-placement='left'] {
+    --zk-drawer-from: translateX(-100%);
+  }
+
+  &[data-placement='top'] {
+    --zk-drawer-from: translateY(-100%);
+  }
+
+  &[data-placement='bottom'] {
+    --zk-drawer-from: translateY(100%);
+  }
 }
 
 .popover,
